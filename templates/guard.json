@@ -1,0 +1,6 @@
+{
+  "always_on": false,
+  "deny_patterns": [],
+  "allow_patterns": [],
+  "protected_paths": []
+}
